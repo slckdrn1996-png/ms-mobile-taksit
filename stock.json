@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T15:20:49.080747+03:00",
-  "updatedAtLabel": "29 Kasım 2026 15:20 (İstanbul)",
-  "count": 67,
+  "updatedAt": "2026-11-29T15:46:48.509828+03:00",
+  "updatedAtLabel": "29 Kasım 2026 15:46 (İstanbul)",
+  "count": 66,
   "products": [
     {
       "code": "ST0009",
@@ -278,12 +278,6 @@
       "name": "İPHONE 15 128GB SİYAH 5 AY GARANTİLİ PİL 86",
       "imei": "351095813862344",
       "price": 40000
-    },
-    {
-      "code": "ST0261",
-      "name": "İPHONE 13 128GB BEYAZ PİL SERVİS",
-      "imei": "35194283637563",
-      "price": 25000
     },
     {
       "code": "ST0262",
