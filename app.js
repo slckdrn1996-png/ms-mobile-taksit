@@ -126,10 +126,15 @@ function findManual(raw) {
     return { kind: "partial", hits: partial };
   }
 
-  if (u.length >= 3) {
-    const codes = products.filter((p) => p.code.toLocaleUpperCase("tr-TR").includes(u));
+  if (u.length >= 2) {
+    const codes = /^ST/i.test(u) ? products.filter((p) => p.code.toLocaleUpperCase("tr-TR").includes(u)) : [];
     if (codes.length) return { kind: "code-partial", hits: codes };
-    const names = products.filter((p) => p.name.toLocaleUpperCase("tr-TR").includes(u));
+    const words = normName(t).split(" ").filter(Boolean);
+    const names = products.filter((p) => {
+      const n = normName(p.name);
+      const nTight = n.replace(/ /g, "");
+      return words.every((w) => n.includes(w) || nTight.includes(w));
+    });
     return { kind: "name", hits: names };
   }
 
@@ -249,7 +254,15 @@ function sanitizeScan(raw) {
     const rest = s.replace(st[0], "");
     if (!/[A-Za-z]{3,}/.test(rest)) return st[0].toLocaleUpperCase("tr-TR");
   }
+  // model adı aramasında boşlukları koru ("14 pro" gibi)
+  if (/[^\d]/.test(s)) {
+    return String(raw == null ? "" : raw).replace(/[\u0000-\u001F\u007F]+/g, " ").replace(/\s+/g, " ").trim();
+  }
   return s;
+}
+
+function normName(x) {
+  return String(x).toLocaleUpperCase("tr-TR").replace(/İ/g, "I").replace(/I/g, "I").replace(/\s+/g, " ").trim();
 }
 
 function looksCompleteScan(raw) {
