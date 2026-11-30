@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T14:14:57.309409+03:00",
-  "updatedAtLabel": "30 Kasım 2026 14:14 (İstanbul)",
-  "count": 66,
+  "updatedAt": "2026-11-30T15:16:23.679913+03:00",
+  "updatedAtLabel": "30 Kasım 2026 15:16 (İstanbul)",
+  "count": 65,
   "products": [
     {
       "code": "ST0009",
@@ -170,12 +170,6 @@
       "name": "İPHONE 14 PRO MAX 256GB MOR PASAPORT KAYITLI PİL 78",
       "imei": "350550256161977",
       "price": 53000
-    },
-    {
-      "code": "ST0235",
-      "name": "İPHONE 17 PRO MAX 256GB MAVİ KAPALI KUTU AF",
-      "imei": "350156807887217",
-      "price": 117000
     },
     {
       "code": "ST0236",
