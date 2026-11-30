@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T11:44:57.805773+03:00",
-  "updatedAtLabel": "30 Kasım 2026 11:44 (İstanbul)",
-  "count": 66,
+  "updatedAt": "2026-11-30T13:15:02.388551+03:00",
+  "updatedAtLabel": "30 Kasım 2026 13:15 (İstanbul)",
+  "count": 65,
   "products": [
     {
       "code": "ST0009",
@@ -58,12 +58,6 @@
       "price": 26500
     },
     {
-      "code": "ST0085",
-      "name": "İPHONE 14 PRO MAX 128GB SİYAH PİL 83",
-      "imei": "359265384733065",
-      "price": 53000
-    },
-    {
       "code": "ST0089",
       "name": "İPHONE 13 128GB SİYAH 128GB PİL 74",
       "imei": "350264526759301",
@@ -104,12 +98,6 @@
       "name": "İPHONE 17 PRO 256GB TURUNCU 11 AY GARANTİLİ PİL 91",
       "imei": "354890660672268",
       "price": 85000
-    },
-    {
-      "code": "ST0168",
-      "name": "İPHONE 17 PRO MAX 256GB TURUNCU KAPALI KUTU AF",
-      "imei": "358072808837485",
-      "price": 117000
     },
     {
       "code": "ST0173",
@@ -398,6 +386,12 @@
       "name": "İPHONE 18 PRO 256GB MAVİ KAPALI KUTU AF",
       "imei": "352378757790906",
       "price": 135000
+    },
+    {
+      "code": "ST0271",
+      "name": "İPHONE XR KIRMIZI",
+      "imei": "356452106553087",
+      "price": 10000
     }
   ]
 }
