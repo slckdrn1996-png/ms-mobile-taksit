@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T10:40:33.707381+03:00",
-  "updatedAtLabel": "1 Aralık 2026 10:40 (İstanbul)",
-  "count": 64,
+  "updatedAt": "2026-12-01T11:14:36.088351+03:00",
+  "updatedAtLabel": "1 Aralık 2026 11:14 (İstanbul)",
+  "count": 61,
   "products": [
     {
       "code": "ST0009",
@@ -238,22 +238,10 @@
       "price": 98500
     },
     {
-      "code": "ST0256",
-      "name": "Mİ 15T PRO 512GB NATUREL YURT DIŞI",
-      "imei": "",
-      "price": 30000
-    },
-    {
       "code": "ST0257",
       "name": "İPHONE 15 128GB SİYAH 5 AY GARANTİLİ PİL 86",
       "imei": "351095813862344",
       "price": 40000
-    },
-    {
-      "code": "ST0262",
-      "name": "İPHONE 18 PRO MAX 256GB BORDO YURT DIŞI DEVİR 27",
-      "imei": "355713692086571",
-      "price": 80000
     },
     {
       "code": "ST0264",
@@ -292,12 +280,6 @@
       "price": 135000
     },
     {
-      "code": "ST0272",
-      "name": "İPHONE 15 PRO 128GB MAVİ YURT DIŞI PİL 88",
-      "imei": "353586943054362",
-      "price": 27000
-    },
-    {
       "code": "ST0273",
       "name": "İPHONE 14 PRO 128GB MOR PASAPORT KAYITLI PİL SERVİS",
       "imei": "356378582900239",
@@ -314,12 +296,6 @@
       "name": "İPHONE 14 PRO MAX 128GB MOR PASAPORT KAYITLI (YIL BAŞINDA AÇILACAK)",
       "imei": "353843244404097",
       "price": 53000
-    },
-    {
-      "code": "ST0139",
-      "name": "İPAD AİR M3 128GB MAVİ",
-      "imei": "",
-      "price": 32000
     },
     {
       "code": "ST0162",
@@ -344,6 +320,12 @@
       "name": "MACBOOK PRO M4 PRO 16 İNÇ",
       "imei": "",
       "price": 105000
+    },
+    {
+      "code": "ST0245",
+      "name": "SAMSUNG GALAXY S26 ULTRA 256GB SİYAH YURT DIŞI",
+      "imei": "359256150188808",
+      "price": 50000
     },
     {
       "code": "ST0253",
@@ -376,16 +358,16 @@
       "price": 135000
     },
     {
-      "code": "ST0271",
-      "name": "İPHONE XR KIRMIZI",
-      "imei": "356452106553087",
-      "price": 10000
-    },
-    {
       "code": "ST0274",
       "name": "MASAÜSTÜ BİLGİSAYAR",
       "imei": "",
       "price": 30000
+    },
+    {
+      "code": "ST0276",
+      "name": "HUAWEİ TABLET",
+      "imei": "",
+      "price": 15000
     }
   ]
 }
