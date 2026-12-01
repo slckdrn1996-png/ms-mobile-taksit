@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T10:14:15.730406+03:00",
-  "updatedAtLabel": "1 Aralık 2026 10:14 (İstanbul)",
-  "count": 65,
+  "updatedAt": "2026-12-01T10:40:33.707381+03:00",
+  "updatedAtLabel": "1 Aralık 2026 10:40 (İstanbul)",
+  "count": 64,
   "products": [
     {
       "code": "ST0009",
@@ -326,12 +326,6 @@
       "name": "SAMSUNG GALAXY A08 128GB MAVİ KAPALI KUTU AF",
       "imei": "350269040655877",
       "price": 12500
-    },
-    {
-      "code": "ST0166",
-      "name": "İPHONE 11 PRO MAX 64GB GOLD PİL SERVİS",
-      "imei": "353920107599351",
-      "price": 18000
     },
     {
       "code": "ST0201",
