@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T16:47:21.405662+03:00",
-  "updatedAtLabel": "1 Aralık 2026 16:47 (İstanbul)",
-  "count": 61,
+  "updatedAt": "2026-12-01T17:13:47.145463+03:00",
+  "updatedAtLabel": "1 Aralık 2026 17:13 (İstanbul)",
+  "count": 55,
   "products": [
     {
       "code": "ST0009",
@@ -26,12 +26,6 @@
       "name": "İPHONE 16 PRO MAX 256GB ÇÖL 5 AY GARANTİLİ PİL 91",
       "imei": "357583475845842",
       "price": 88000
-    },
-    {
-      "code": "ST0023",
-      "name": "İPHONE 14 PRO MAX 128GB GOLD PİL 74",
-      "imei": "351088763261666",
-      "price": 53000
     },
     {
       "code": "ST0038",
@@ -68,12 +62,6 @@
       "name": "İPHONE 15 PRO MAX 256GB MAVİ PİL 86",
       "imei": "355975764923573",
       "price": 70000
-    },
-    {
-      "code": "ST0140",
-      "name": "İPHONE 16 128GB YEŞİL 3 AY GARANTİLİ PİL 87",
-      "imei": "356880927165709",
-      "price": 55000
     },
     {
       "code": "ST0145",
@@ -152,12 +140,6 @@
       "name": "İPHONE 13 PRO MAX 256GB MAVİ PİL 79",
       "imei": "358442713650077",
       "price": 45000
-    },
-    {
-      "code": "ST0219",
-      "name": "İPHONE 15 PRO MAX 256GB MAVİ PİL 82",
-      "imei": "357164765723963",
-      "price": 70000
     },
     {
       "code": "ST0230",
@@ -274,12 +256,6 @@
       "price": 135000
     },
     {
-      "code": "ST0273",
-      "name": "İPHONE 14 PRO 128GB MOR PASAPORT KAYITLI PİL SERVİS",
-      "imei": "356378582900239",
-      "price": 45000
-    },
-    {
       "code": "ST0277",
       "name": "İPHONE 16 PRO 128GB ÇÖL PİL 90",
       "imei": "359860302996420",
@@ -346,12 +322,6 @@
       "price": 44000
     },
     {
-      "code": "ST0263",
-      "name": "SAMSUNG GALAXY S25 ULTRA 512GB SİYAH TÜRKİYE",
-      "imei": "354911397137027",
-      "price": 58000
-    },
-    {
       "code": "ST0268",
       "name": "İPHONE 18 PRO 256GB MAVİ KAPALI KUTU AF",
       "imei": "352378757790906",
@@ -362,12 +332,6 @@
       "name": "MASAÜSTÜ BİLGİSAYAR",
       "imei": "",
       "price": 30000
-    },
-    {
-      "code": "ST0276",
-      "name": "HUAWEİ TABLET",
-      "imei": "",
-      "price": 15000
     }
   ]
 }
