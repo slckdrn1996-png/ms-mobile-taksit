@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T16:51:02.135716+03:00",
-  "updatedAtLabel": "2 Aralık 2026 16:51 (İstanbul)",
-  "count": 53,
+  "updatedAt": "2026-12-02T17:18:49.614594+03:00",
+  "updatedAtLabel": "2 Aralık 2026 17:18 (İstanbul)",
+  "count": 51,
   "products": [
     {
       "code": "ST0009",
@@ -76,12 +76,6 @@
       "price": 73500
     },
     {
-      "code": "ST0164",
-      "name": "İPHONE 17 PRO 256GB TURUNCU 11 AY GARANTİLİ PİL 91",
-      "imei": "354890660672268",
-      "price": 85000
-    },
-    {
       "code": "ST0173",
       "name": "İPHONE 17 PRO MAX 256GB TURUNCU 16 AY GARANTİLİ PİL 98",
       "imei": "353806440614363",
@@ -146,12 +140,6 @@
       "name": "İPHONE 14 PRO MAX 128GB SİYAH PİL 80",
       "imei": "358034168661590",
       "price": 50000
-    },
-    {
-      "code": "ST0231",
-      "name": "İPHONE 14 PRO MAX 256GB MOR PASAPORT KAYITLI PİL 78",
-      "imei": "350550256161977",
-      "price": 53000
     },
     {
       "code": "ST0236",
