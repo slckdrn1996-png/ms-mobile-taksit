@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T19:13:36.749696+03:00",
-  "updatedAtLabel": "3 Aralık 2026 19:13 (İstanbul)",
-  "count": 52,
+  "updatedAt": "2026-12-03T19:43:42.880410+03:00",
+  "updatedAtLabel": "3 Aralık 2026 19:43 (İstanbul)",
+  "count": 53,
   "products": [
     {
       "code": "ST0009",
@@ -314,6 +314,12 @@
       "name": "MASAÜSTÜ BİLGİSAYAR",
       "imei": "",
       "price": 30000
+    },
+    {
+      "code": "ST0282",
+      "name": "İPAD A16 128GB BEYAZ 22 AY GARANTİLİ",
+      "imei": "",
+      "price": 20000
     }
   ]
 }
