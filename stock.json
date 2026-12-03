@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T17:15:18.111946+03:00",
-  "updatedAtLabel": "3 Aralık 2026 17:15 (İstanbul)",
-  "count": 52,
+  "updatedAt": "2026-12-03T17:51:34.821172+03:00",
+  "updatedAtLabel": "3 Aralık 2026 17:51 (İstanbul)",
+  "count": 53,
   "products": [
     {
       "code": "ST0009",
@@ -242,6 +242,12 @@
       "name": "İPHONE 14 PRO 128GB SİYAH PİL SERVİS",
       "imei": "350666972890903",
       "price": 45000
+    },
+    {
+      "code": "ST0281",
+      "name": "İPHONE 12 64GB BEYAZ PİL SERVİS",
+      "imei": "353031112785751",
+      "price": 15000
     },
     {
       "code": "ST0042",
