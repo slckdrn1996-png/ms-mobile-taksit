@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T13:47:39.769937+03:00",
-  "updatedAtLabel": "3 Aralık 2026 13:47 (İstanbul)",
-  "count": 51,
+  "updatedAt": "2026-12-03T14:15:56.101442+03:00",
+  "updatedAtLabel": "3 Aralık 2026 14:15 (İstanbul)",
+  "count": 52,
   "products": [
     {
       "code": "ST0009",
@@ -236,6 +236,12 @@
       "name": "İPHONE 17 PRO 256GB BEYAZ 23 AY GARANTİLİ DEVİR (19)",
       "imei": "350546898698160",
       "price": 100000
+    },
+    {
+      "code": "ST0280",
+      "name": "İPHONE 14 PRO 128GB SİYAH PİL SERVİS",
+      "imei": "350666972890903",
+      "price": 45000
     },
     {
       "code": "ST0042",
