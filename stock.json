@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T12:13:04.039030+03:00",
-  "updatedAtLabel": "4 Aralık 2026 12:13 (İstanbul)",
-  "count": 55,
+  "updatedAt": "2026-12-04T12:49:34.266500+03:00",
+  "updatedAtLabel": "4 Aralık 2026 12:49 (İstanbul)",
+  "count": 56,
   "products": [
     {
       "code": "ST0009",
@@ -254,6 +254,12 @@
       "name": "İPHONE 15 128GB MAVİ KAPALI KUTU AF",
       "imei": "350258127148203",
       "price": 58000
+    },
+    {
+      "code": "ST0285",
+      "name": "İPHONE 16 PRO MAX 256GB ÇÖL PİL 92",
+      "imei": "356415754127389",
+      "price": 85000
     },
     {
       "code": "ST0042",
