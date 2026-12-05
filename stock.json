@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05T16:16:47.401962+03:00",
-  "updatedAtLabel": "5 Aralık 2026 16:16 (İstanbul)",
-  "count": 56,
+  "updatedAt": "2026-12-05T16:42:46.969813+03:00",
+  "updatedAtLabel": "5 Aralık 2026 16:42 (İstanbul)",
+  "count": 55,
   "products": [
     {
       "code": "ST0009",
@@ -218,12 +218,6 @@
       "name": "İPHONE 16 PRO 128GB ÇÖL PİL 90",
       "imei": "359860302996420",
       "price": 75000
-    },
-    {
-      "code": "ST0279",
-      "name": "İPHONE 17 PRO 256GB BEYAZ 23 AY GARANTİLİ DEVİR (19)",
-      "imei": "350546898698160",
-      "price": 100000
     },
     {
       "code": "ST0280",
