@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05T14:12:16.418491+03:00",
-  "updatedAtLabel": "5 Aralık 2026 14:12 (İstanbul)",
-  "count": 56,
+  "updatedAt": "2026-12-05T14:40:55.132023+03:00",
+  "updatedAtLabel": "5 Aralık 2026 14:40 (İstanbul)",
+  "count": 55,
   "products": [
     {
       "code": "ST0009",
@@ -55,12 +55,6 @@
       "code": "ST0106",
       "name": "SAMSUNG GALAXY S26 FE 256GB MAVİ KAPALI KUTU AF",
       "imei": "350232290424857",
-      "price": 50000
-    },
-    {
-      "code": "ST0112",
-      "name": "İPHONE 14 PRO MAX 128GB SİYAH PİL 75",
-      "imei": "350089114751679",
       "price": 50000
     },
     {
@@ -140,6 +134,12 @@
       "name": "İPHONE 14 PRO MAX 128GB SİYAH PİL 80",
       "imei": "358034168661590",
       "price": 50000
+    },
+    {
+      "code": "ST0234",
+      "name": "İPHONE 18 PRO MAX 256GB BORDO YURT DIŞI DEVİR 9",
+      "imei": "351139797996080",
+      "price": 80000
     },
     {
       "code": "ST0236",
@@ -242,12 +242,6 @@
       "name": "İPHONE 12 64GB BEYAZ PİL SERVİS",
       "imei": "353031112785751",
       "price": 15000
-    },
-    {
-      "code": "ST0283",
-      "name": "İPHONE 15 128GB MAVİ KAPALI KUTU AF",
-      "imei": "356153577125146",
-      "price": 58000
     },
     {
       "code": "ST0284",
