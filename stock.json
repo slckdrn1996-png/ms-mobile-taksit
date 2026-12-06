@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T16:17:44.150558+03:00",
-  "updatedAtLabel": "6 Aralık 2026 16:17 (İstanbul)",
-  "count": 52,
+  "updatedAt": "2026-12-06T16:43:13.994556+03:00",
+  "updatedAtLabel": "6 Aralık 2026 16:43 (İstanbul)",
+  "count": 51,
   "products": [
     {
       "code": "ST0009",
@@ -242,12 +242,6 @@
       "name": "İPHONE 13 128GB MAVİ PİL SERVİS",
       "imei": "351520704769258",
       "price": 25000
-    },
-    {
-      "code": "ST0291",
-      "name": "İPHONE 16 PRO MAX 256GB NATUREL 8 AY GARANTİLİ PİL 92",
-      "imei": "357309613465602",
-      "price": 88000
     },
     {
       "code": "ST0042",
