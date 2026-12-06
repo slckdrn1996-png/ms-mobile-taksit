@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T14:11:32.616187+03:00",
-  "updatedAtLabel": "6 Aralık 2026 14:11 (İstanbul)",
-  "count": 55,
+  "updatedAt": "2026-12-06T14:47:16.642917+03:00",
+  "updatedAtLabel": "6 Aralık 2026 14:47 (İstanbul)",
+  "count": 53,
   "products": [
     {
       "code": "ST0009",
@@ -82,12 +82,6 @@
       "price": 42500
     },
     {
-      "code": "ST0182",
-      "name": "İPHONE 17 PRO MAX 512GB TURUNCU 17 AY GARANTİLİ PİL 99",
-      "imei": "351500507983876",
-      "price": 108000
-    },
-    {
       "code": "ST0184",
       "name": "İPHONE 14 PRO 128GB SİYAH PİL SERVİS",
       "imei": "357170541780565",
@@ -151,12 +145,6 @@
       "code": "ST0240",
       "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU MF",
       "imei": "358582918606166",
-      "price": 150000
-    },
-    {
-      "code": "ST0241",
-      "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU MF",
-      "imei": "358582918502654",
       "price": 150000
     },
     {
