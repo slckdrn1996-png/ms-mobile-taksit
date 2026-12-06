@@ -1,19 +1,13 @@
 {
-  "updatedAt": "2026-12-06T15:13:08.237107+03:00",
-  "updatedAtLabel": "6 Aralık 2026 15:13 (İstanbul)",
-  "count": 53,
+  "updatedAt": "2026-12-06T15:44:44.457951+03:00",
+  "updatedAtLabel": "6 Aralık 2026 15:44 (İstanbul)",
+  "count": 52,
   "products": [
     {
       "code": "ST0009",
       "name": "İPHONE 15 PLUS 128GB YEŞİL GARANTİ 1 AY PİL 86",
       "imei": "3562238155970510",
       "price": 50000
-    },
-    {
-      "code": "ST0010",
-      "name": "İPHONE 15 PRO 128GB BEYAZ PİL 86",
-      "imei": "354781545973213",
-      "price": 63000
     },
     {
       "code": "ST0014",
@@ -250,6 +244,12 @@
       "price": 25000
     },
     {
+      "code": "ST0291",
+      "name": "İPHONE 16 PRO MAX 256GB NATUREL 8 AY GARANTİLİ PİL 92",
+      "imei": "357309613465602",
+      "price": 88000
+    },
+    {
       "code": "ST0042",
       "name": "APPLE ŞARJ KABLOSU",
       "imei": "",
@@ -278,12 +278,6 @@
       "name": "MACBOOK PRO M4 PRO 16 İNÇ",
       "imei": "",
       "price": 105000
-    },
-    {
-      "code": "ST0245",
-      "name": "SAMSUNG GALAXY S26 ULTRA 256GB SİYAH YURT DIŞI",
-      "imei": "359256150188808",
-      "price": 50000
     },
     {
       "code": "ST0253",
