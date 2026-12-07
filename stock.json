@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T15:46:07.607759+03:00",
-  "updatedAtLabel": "7 Aralık 2026 15:46 (İstanbul)",
-  "count": 57,
+  "updatedAt": "2026-12-07T16:16:14.356428+03:00",
+  "updatedAtLabel": "7 Aralık 2026 16:16 (İstanbul)",
+  "count": 56,
   "products": [
     {
       "code": "ST0009",
@@ -110,12 +110,6 @@
       "name": "İPHONE 14 PRO MAX 128GB SİYAH PİL 80",
       "imei": "358034168661590",
       "price": 50000
-    },
-    {
-      "code": "ST0234",
-      "name": "İPHONE 18 PRO MAX 256GB BORDO YURT DIŞI DEVİR 9",
-      "imei": "351139797996080",
-      "price": 80000
     },
     {
       "code": "ST0236",
@@ -274,10 +268,10 @@
       "price": 55000
     },
     {
-      "code": "ST0292",
-      "name": "SAMSUNG GALAXY S23 256GB YEŞİL",
-      "imei": "353574991447175",
-      "price": 20000
+      "code": "ST0303",
+      "name": "İPHONE 16 PRO 128GB NATUREL PİL 86",
+      "imei": "351385191260272",
+      "price": 72000
     },
     {
       "code": "ST0042",
