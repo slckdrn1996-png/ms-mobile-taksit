@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T10:39:41.547708+03:00",
-  "updatedAtLabel": "7 Aralık 2026 10:39 (İstanbul)",
-  "count": 52,
+  "updatedAt": "2026-12-07T11:21:44.235099+03:00",
+  "updatedAtLabel": "7 Aralık 2026 11:21 (İstanbul)",
+  "count": 50,
   "products": [
     {
       "code": "ST0009",
@@ -82,22 +82,10 @@
       "price": 45000
     },
     {
-      "code": "ST0187",
-      "name": "İPHONE 18 PRO 256GB BORDO 24 AY GARANTİLİ DEVİR 1",
-      "imei": "359344198440801",
-      "price": 130000
-    },
-    {
       "code": "ST0195",
       "name": "İPHONE 15 PRO MAX 256GB NATUREL PİL 82",
       "imei": "351149519162424",
       "price": 70000
-    },
-    {
-      "code": "ST0203",
-      "name": "İPHONE 17 PRO MAX 256GB TURUNCU KAPALI KUTU MF",
-      "imei": "357746908238840",
-      "price": 117000
     },
     {
       "code": "ST0205",
@@ -152,12 +140,6 @@
       "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU MF",
       "imei": "358582917414596",
       "price": 150000
-    },
-    {
-      "code": "ST0246",
-      "name": "İPHONE 17 PRO MAX 256GB BEYAZ KAPALI KUTU MF",
-      "imei": "355579667063592",
-      "price": 125000
     },
     {
       "code": "ST0257",
@@ -242,6 +224,12 @@
       "name": "İPHONE 13 128GB MAVİ PİL SERVİS",
       "imei": "351520704769258",
       "price": 25000
+    },
+    {
+      "code": "ST0293",
+      "name": "İPHONE 17 256GB SİYAH KAPALI KUTU MF YOK",
+      "imei": "358080228373031",
+      "price": 85000
     },
     {
       "code": "ST0292",
