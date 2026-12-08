@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T14:44:21.207840+03:00",
-  "updatedAtLabel": "8 Aralık 2026 14:44 (İstanbul)",
-  "count": 60,
+  "updatedAt": "2026-12-08T15:12:36.049106+03:00",
+  "updatedAtLabel": "8 Aralık 2026 15:12 (İstanbul)",
+  "count": 61,
   "products": [
     {
       "code": "ST0009",
@@ -338,6 +338,12 @@
       "name": "DJİ AVATA 2",
       "imei": "",
       "price": 44000
+    },
+    {
+      "code": "ST0263",
+      "name": "SAMSUNG GALAXY S25 ULTRA 512GB SİYAH TÜRKİYE",
+      "imei": "354911397137027",
+      "price": 58000
     },
     {
       "code": "ST0268",
