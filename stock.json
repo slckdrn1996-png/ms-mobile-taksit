@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T13:15:05.347457+03:00",
-  "updatedAtLabel": "8 Aralık 2026 13:15 (İstanbul)",
-  "count": 61,
+  "updatedAt": "2026-12-08T13:46:50.043280+03:00",
+  "updatedAtLabel": "8 Aralık 2026 13:46 (İstanbul)",
+  "count": 60,
   "products": [
     {
       "code": "ST0009",
@@ -44,12 +44,6 @@
       "name": "İPHONE 13 128GB KIRMIZI PİL 74",
       "imei": "359451180986335",
       "price": 26500
-    },
-    {
-      "code": "ST0128",
-      "name": "İPHONE 15 PRO MAX 256GB MAVİ PİL 86",
-      "imei": "355975764923573",
-      "price": 70000
     },
     {
       "code": "ST0145",
