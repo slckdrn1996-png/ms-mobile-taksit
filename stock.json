@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T20:14:50.972757+03:00",
-  "updatedAtLabel": "8 Aralık 2026 20:14 (İstanbul)",
-  "count": 61,
+  "updatedAt": "2026-12-08T20:45:54.056662+03:00",
+  "updatedAtLabel": "8 Aralık 2026 20:45 (İstanbul)",
+  "count": 59,
   "products": [
     {
       "code": "ST0009",
@@ -80,12 +80,6 @@
       "name": "İPHONE 14 PRO 128GB MOR PASAPORT KAYITLI PİL 85",
       "imei": "357442889162270",
       "price": 50000
-    },
-    {
-      "code": "ST0210",
-      "name": "İPHONE 15 PRO MAX 256GB NATUREL PİL 84",
-      "imei": "357164767056099",
-      "price": 70000
     },
     {
       "code": "ST0215",
@@ -362,12 +356,6 @@
       "name": "İPAD A16 128GB BEYAZ 22 AY GARANTİLİ",
       "imei": "",
       "price": 20000
-    },
-    {
-      "code": "ST0310",
-      "name": "Mİ 17T PRO 512GB SİYAH YURT DIŞI",
-      "imei": "",
-      "price": 35000
     }
   ]
 }
