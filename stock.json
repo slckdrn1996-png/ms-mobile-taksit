@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T09:14:29.283118+03:00",
-  "updatedAtLabel": "9 Aralık 2026 09:14 (İstanbul)",
-  "count": 59,
+  "updatedAt": "2026-12-09T09:47:45.178695+03:00",
+  "updatedAtLabel": "9 Aralık 2026 09:47 (İstanbul)",
+  "count": 58,
   "products": [
     {
       "code": "ST0009",
@@ -116,12 +116,6 @@
       "name": "İPHONE 15 128GB SİYAH 5 AY GARANTİLİ PİL 86",
       "imei": "351095813862344",
       "price": 40000
-    },
-    {
-      "code": "ST0265",
-      "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU AF",
-      "imei": "356800519560877",
-      "price": 150000
     },
     {
       "code": "ST0266",
