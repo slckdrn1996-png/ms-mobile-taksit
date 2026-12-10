@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T11:14:48.914968+03:00",
-  "updatedAtLabel": "10 Aralık 2026 11:14 (İstanbul)",
-  "count": 57,
+  "updatedAt": "2026-12-10T11:39:07.505262+03:00",
+  "updatedAtLabel": "10 Aralık 2026 11:39 (İstanbul)",
+  "count": 56,
   "products": [
     {
       "code": "ST0009",
@@ -92,12 +92,6 @@
       "name": "İPHONE 16 PRO MAX 256GB ÇÖL PİL 90",
       "imei": "351613327083429",
       "price": 85000
-    },
-    {
-      "code": "ST0240",
-      "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU MF",
-      "imei": "358582918606166",
-      "price": 150000
     },
     {
       "code": "ST0243",
