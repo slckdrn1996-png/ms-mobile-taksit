@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T13:13:44.152310+03:00",
-  "updatedAtLabel": "11 Aralık 2026 13:13 (İstanbul)",
+  "updatedAt": "2026-12-11T13:40:06.377460+03:00",
+  "updatedAtLabel": "11 Aralık 2026 13:40 (İstanbul)",
   "count": 59,
   "products": [
     {
@@ -310,10 +310,10 @@
       "price": 1150
     },
     {
-      "code": "ST0244",
-      "name": "MACBOOK PRO M4 PRO 16 İNÇ",
-      "imei": "",
-      "price": 105000
+      "code": "ST0245",
+      "name": "SAMSUNG GALAXY S26 ULTRA 256GB SİYAH YURT DIŞI",
+      "imei": "359256150188808",
+      "price": 50000
     },
     {
       "code": "ST0253",
