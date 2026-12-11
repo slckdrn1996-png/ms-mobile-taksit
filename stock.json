@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T16:17:53.551980+03:00",
-  "updatedAtLabel": "11 Aralık 2026 16:17 (İstanbul)",
-  "count": 58,
+  "updatedAt": "2026-12-11T16:39:47.779306+03:00",
+  "updatedAtLabel": "11 Aralık 2026 16:39 (İstanbul)",
+  "count": 57,
   "products": [
     {
       "code": "ST0009",
@@ -26,12 +26,6 @@
       "name": "APPLE 40WAT ŞARJ BAŞLIĞI",
       "imei": "",
       "price": 2350
-    },
-    {
-      "code": "ST0038",
-      "name": "İPHONE 16 PRO MAX 512GB NATUREL 8 AY GARANTİLİ PİL 90",
-      "imei": "355564848787541",
-      "price": 93000
     },
     {
       "code": "ST0055",
