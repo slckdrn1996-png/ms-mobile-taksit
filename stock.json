@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T14:13:38.475856+03:00",
-  "updatedAtLabel": "11 Aralık 2026 14:13 (İstanbul)",
-  "count": 59,
+  "updatedAt": "2026-12-11T14:38:36.532561+03:00",
+  "updatedAtLabel": "11 Aralık 2026 14:38 (İstanbul)",
+  "count": 58,
   "products": [
     {
       "code": "ST0009",
@@ -200,12 +200,6 @@
       "name": "İPHONE 16 PRO 128GB NATUREL PİL 86",
       "imei": "351385191260272",
       "price": 72000
-    },
-    {
-      "code": "ST0304",
-      "name": "İPHONE 17 PRO 256GB BEYAZ 18 AY GARANTİLİ PİL 99",
-      "imei": "352963343902907",
-      "price": 100000
     },
     {
       "code": "ST0305",
