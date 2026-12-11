@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T17:37:05.620564+03:00",
-  "updatedAtLabel": "11 Aralık 2026 17:37 (İstanbul)",
-  "count": 59,
+  "updatedAt": "2026-12-11T18:14:48.666076+03:00",
+  "updatedAtLabel": "11 Aralık 2026 18:14 (İstanbul)",
+  "count": 57,
   "products": [
     {
       "code": "ST0009",
@@ -202,12 +202,6 @@
       "price": 110000
     },
     {
-      "code": "ST0306",
-      "name": "İPHONE 17 PRO MAX 256GB TURUNCU KAPALI KUTU MF",
-      "imei": "358072808892704",
-      "price": 115000
-    },
-    {
       "code": "ST0307",
       "name": "İPHONE 17 PRO MAX 256GB TURUNCU KAPALI KUTU MF",
       "imei": "355211759540929",
@@ -296,12 +290,6 @@
       "name": "İPHONE 14 PRO MAX 128GB MOR PASAPORT KAYITLI (YIL BAŞINDA AÇILACAK)",
       "imei": "353843244404097",
       "price": 53000
-    },
-    {
-      "code": "ST0162",
-      "name": "SAMSUNG GALAXY A08 128GB MAVİ KAPALI KUTU AF",
-      "imei": "350269040655877",
-      "price": 12500
     },
     {
       "code": "ST0207",
