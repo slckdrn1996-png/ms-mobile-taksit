@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T10:37:20.419341+03:00",
-  "updatedAtLabel": "11 Aralık 2026 10:37 (İstanbul)",
-  "count": 58,
+  "updatedAt": "2026-12-11T11:10:56.651194+03:00",
+  "updatedAtLabel": "11 Aralık 2026 11:10 (İstanbul)",
+  "count": 56,
   "products": [
     {
       "code": "ST0009",
@@ -38,12 +38,6 @@
       "name": "İPHONE 16 PRO MAX 256GB NATUREL PİL 91",
       "imei": "3546144440493260",
       "price": 85000
-    },
-    {
-      "code": "ST0056",
-      "name": "İPHONE 13 128GB KIRMIZI PİL 74",
-      "imei": "359451180986335",
-      "price": 26500
     },
     {
       "code": "ST0145",
@@ -98,12 +92,6 @@
       "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU MF",
       "imei": "358582917414596",
       "price": 150000
-    },
-    {
-      "code": "ST0257",
-      "name": "İPHONE 15 128GB SİYAH 5 AY GARANTİLİ PİL 86",
-      "imei": "351095813862344",
-      "price": 40000
     },
     {
       "code": "ST0269",
