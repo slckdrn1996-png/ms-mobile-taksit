@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T13:40:06.377460+03:00",
-  "updatedAtLabel": "11 Aralık 2026 13:40 (İstanbul)",
+  "updatedAt": "2026-12-11T14:13:38.475856+03:00",
+  "updatedAtLabel": "11 Aralık 2026 14:13 (İstanbul)",
   "count": 59,
   "products": [
     {
@@ -80,6 +80,12 @@
       "name": "İPHONE 14 PRO MAX 128GB SİYAH PİL 80",
       "imei": "358034168661590",
       "price": 50000
+    },
+    {
+      "code": "ST0234",
+      "name": "İPHONE 18 PRO MAX 256GB BORDO YURT DIŞI DEVİR 9",
+      "imei": "351139797996080",
+      "price": 80000
     },
     {
       "code": "ST0236",
@@ -163,12 +169,6 @@
       "code": "ST0295",
       "name": "İPHONE 15 PRO 256GB BEYAZ PİL 89",
       "imei": "351135560516881",
-      "price": 65000
-    },
-    {
-      "code": "ST0296",
-      "name": "İPHONE 17 PRO MAX 256GB TURUNCU YURT DIŞI",
-      "imei": "358072800841733",
       "price": 65000
     },
     {
