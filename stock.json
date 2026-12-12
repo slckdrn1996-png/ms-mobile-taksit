@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T19:08:52.353537+03:00",
-  "updatedAtLabel": "12 Aralık 2026 19:08 (İstanbul)",
-  "count": 61,
+  "updatedAt": "2026-12-12T19:45:45.262909+03:00",
+  "updatedAtLabel": "12 Aralık 2026 19:45 (İstanbul)",
+  "count": 60,
   "products": [
     {
       "code": "ST0009",
@@ -205,12 +205,6 @@
       "code": "ST0307",
       "name": "İPHONE 17 PRO MAX 256GB TURUNCU KAPALI KUTU MF",
       "imei": "355211759540929",
-      "price": 115000
-    },
-    {
-      "code": "ST0308",
-      "name": "İPHONE 17 PRO MAX 256GB TURUNCU KAPALI KUTU MF",
-      "imei": "355211759150521",
       "price": 115000
     },
     {
