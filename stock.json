@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T13:42:13.249340+03:00",
-  "updatedAtLabel": "12 Aralık 2026 13:42 (İstanbul)",
-  "count": 57,
+  "updatedAt": "2026-12-12T14:13:58.024287+03:00",
+  "updatedAtLabel": "12 Aralık 2026 14:13 (İstanbul)",
+  "count": 61,
   "products": [
     {
       "code": "ST0009",
@@ -280,6 +280,24 @@
       "price": 147000
     },
     {
+      "code": "ST0324",
+      "name": "İPHONE 18 PRO MAX 512GB BORDO KAPALI KUTU 24 AY GARANTİLİ MF",
+      "imei": "359544635310869",
+      "price": 160000
+    },
+    {
+      "code": "ST0325",
+      "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU 24 AY GARANTİLİ AF",
+      "imei": "35021471923757",
+      "price": 147000
+    },
+    {
+      "code": "ST0326",
+      "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU 24 AY GARANTİLİ AF",
+      "imei": "350214716766954",
+      "price": 147000
+    },
+    {
       "code": "ST0042",
       "name": "APPLE ŞARJ KABLOSU",
       "imei": "",
@@ -344,6 +362,12 @@
       "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU 24 AY GARANTİLİ MF",
       "imei": "353886338572394",
       "price": 147000
+    },
+    {
+      "code": "ST0323",
+      "name": "İPHONE 18 PRO MAX 512GB BORDO KAPALI KUTU 24 AY GARANTİLİ MF",
+      "imei": "359544635268133",
+      "price": 160000
     }
   ]
 }
