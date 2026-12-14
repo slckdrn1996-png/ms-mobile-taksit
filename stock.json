@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T13:08:54.381556+03:00",
-  "updatedAtLabel": "14 Aralık 2026 13:08 (İstanbul)",
-  "count": 58,
+  "updatedAt": "2026-12-14T13:38:39.445012+03:00",
+  "updatedAtLabel": "14 Aralık 2026 13:38 (İstanbul)",
+  "count": 57,
   "products": [
     {
       "code": "ST0009",
@@ -122,12 +122,6 @@
       "name": "İPHONE 16 PRO MAX 256GB ÇÖL PİL 92",
       "imei": "356415754127389",
       "price": 85000
-    },
-    {
-      "code": "ST0287",
-      "name": "İPHONE 15 128GB SİYAH PİL 85",
-      "imei": "35350909889414",
-      "price": 37000
     },
     {
       "code": "ST0288",
