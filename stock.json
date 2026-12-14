@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T18:44:57.506371+03:00",
-  "updatedAtLabel": "14 Aralık 2026 18:44 (İstanbul)",
-  "count": 54,
+  "updatedAt": "2026-12-14T19:18:28.035451+03:00",
+  "updatedAtLabel": "14 Aralık 2026 19:18 (İstanbul)",
+  "count": 53,
   "products": [
     {
       "code": "ST0009",
@@ -116,12 +116,6 @@
       "name": "İPHONE 16 PRO MAX 256GB ÇÖL PİL 92",
       "imei": "356415754127389",
       "price": 85000
-    },
-    {
-      "code": "ST0288",
-      "name": "İPHONE 15 PRO MAX 512GB NATUREL PİL 81 (EKRAN ORJİNALİYLE DEĞİŞTİ)",
-      "imei": "359732436841733",
-      "price": 68000
     },
     {
       "code": "ST0289",
