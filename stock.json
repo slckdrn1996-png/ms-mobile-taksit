@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T13:38:39.445012+03:00",
-  "updatedAtLabel": "14 Aralık 2026 13:38 (İstanbul)",
-  "count": 57,
+  "updatedAt": "2026-12-14T14:10:53.695047+03:00",
+  "updatedAtLabel": "14 Aralık 2026 14:10 (İstanbul)",
+  "count": 56,
   "products": [
     {
       "code": "ST0009",
@@ -296,12 +296,6 @@
       "name": "APPLE 20W ŞARJ BAŞLIĞI",
       "imei": "",
       "price": 1150
-    },
-    {
-      "code": "ST0245",
-      "name": "SAMSUNG GALAXY S26 ULTRA 256GB SİYAH YURT DIŞI",
-      "imei": "359256150188808",
-      "price": 50000
     },
     {
       "code": "ST0253",
