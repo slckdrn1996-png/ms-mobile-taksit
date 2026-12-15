@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T20:09:10.847181+03:00",
-  "updatedAtLabel": "15 Aralık 2026 20:09 (İstanbul)",
-  "count": 53,
+  "updatedAt": "2026-12-15T20:41:12.252999+03:00",
+  "updatedAtLabel": "15 Aralık 2026 20:41 (İstanbul)",
+  "count": 51,
   "products": [
     {
       "code": "ST0009",
@@ -256,22 +256,10 @@
       "price": 147000
     },
     {
-      "code": "ST0327",
-      "name": "İPHONE 17 PRO 256GB TURUNCU 13 AY GARANTİLİ PİL 97",
-      "imei": "358418986409235",
-      "price": 98000
-    },
-    {
       "code": "ST0042",
       "name": "APPLE ŞARJ KABLOSU",
       "imei": "",
       "price": 1150
-    },
-    {
-      "code": "ST0110",
-      "name": "İPHONE 14 PRO MAX 128GB MOR PASAPORT KAYITLI (YIL BAŞINDA AÇILACAK)",
-      "imei": "353843244404097",
-      "price": 53000
     },
     {
       "code": "ST0207",
