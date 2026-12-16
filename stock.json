@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T09:45:29.337965+03:00",
-  "updatedAtLabel": "16 Aralık 2026 09:45 (İstanbul)",
-  "count": 51,
+  "updatedAt": "2026-12-16T10:15:24.096043+03:00",
+  "updatedAtLabel": "16 Aralık 2026 10:15 (İstanbul)",
+  "count": 55,
   "products": [
     {
       "code": "ST0009",
@@ -254,6 +254,30 @@
       "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU 24 AY GARANTİLİ AF",
       "imei": "35021471923757",
       "price": 147000
+    },
+    {
+      "code": "ST0328",
+      "name": "İPHONE 18 PRO 256GB BORDO KAPALI KUTU 24 AY GARANTİLİ AF",
+      "imei": "352378758591394",
+      "price": 135000
+    },
+    {
+      "code": "ST0329",
+      "name": "İPHONE 18 PRO 256GB BORDO KAPALI KUTU 24 AY GARANTİLİ AF",
+      "imei": "3523787587126669",
+      "price": 135000
+    },
+    {
+      "code": "ST0330",
+      "name": "İPHONE 14 PRO MAX 256GB MOR PASAPORT KAYITLI PİL SERVİS",
+      "imei": "350636277562184",
+      "price": 55000
+    },
+    {
+      "code": "ST0331",
+      "name": "İPHONE 13 128GB SİYAH PİL SERVİS",
+      "imei": "351212584434886",
+      "price": 25000
     },
     {
       "code": "ST0042",
