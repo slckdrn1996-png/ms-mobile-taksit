@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T17:10:43.962960+03:00",
-  "updatedAtLabel": "17 Aralık 2026 17:10 (İstanbul)",
-  "count": 55,
+  "updatedAt": "2026-12-17T17:48:34.012119+03:00",
+  "updatedAtLabel": "17 Aralık 2026 17:48 (İstanbul)",
+  "count": 54,
   "products": [
     {
       "code": "ST0009",
@@ -152,12 +152,6 @@
       "name": "İPHONE 14 PRO MAX 128GB BEYAZ PİL 80",
       "imei": "357170853922037",
       "price": 53000
-    },
-    {
-      "code": "ST0300",
-      "name": "İPHONE 18 PRO MAX 256GB MAVİ KAPALI KUTU MF",
-      "imei": "358582918583068",
-      "price": 145000
     },
     {
       "code": "ST0301",
