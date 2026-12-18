@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T15:14:39.394969+03:00",
-  "updatedAtLabel": "18 Aralık 2026 15:14 (İstanbul)",
-  "count": 52,
+  "updatedAt": "2026-12-18T15:37:18.551957+03:00",
+  "updatedAtLabel": "18 Aralık 2026 15:37 (İstanbul)",
+  "count": 50,
   "products": [
     {
       "code": "ST0009",
@@ -164,18 +164,6 @@
       "name": "İPHONE 16 PRO 128GB NATUREL PİL 86",
       "imei": "351385191260272",
       "price": 72000
-    },
-    {
-      "code": "ST0307",
-      "name": "İPHONE 17 PRO MAX 256GB TURUNCU KAPALI KUTU MF",
-      "imei": "355211759540929",
-      "price": 115000
-    },
-    {
-      "code": "ST0309",
-      "name": "İPHONE 17 PRO MAX 256GB TURUNCU KAPALI KUTU MF",
-      "imei": "355211759056843",
-      "price": 113000
     },
     {
       "code": "ST0311",
