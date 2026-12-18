@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T11:46:14.838181+03:00",
-  "updatedAtLabel": "18 Aralık 2026 11:46 (İstanbul)",
-  "count": 54,
+  "updatedAt": "2026-12-18T12:13:18.876453+03:00",
+  "updatedAtLabel": "18 Aralık 2026 12:13 (İstanbul)",
+  "count": 53,
   "products": [
     {
       "code": "ST0009",
@@ -164,12 +164,6 @@
       "name": "İPHONE 16 PRO 128GB NATUREL PİL 86",
       "imei": "351385191260272",
       "price": 72000
-    },
-    {
-      "code": "ST0305",
-      "name": "İPHONE 17 PRO MAX 512GB TURUNCU 14 AY GARANTİLİ PİL 100",
-      "imei": "357903259649782",
-      "price": 110000
     },
     {
       "code": "ST0307",
