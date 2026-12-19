@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T08:38:33.086039+03:00",
-  "updatedAtLabel": "19 Aralık 2026 08:38 (İstanbul)",
-  "count": 51,
+  "updatedAt": "2026-12-19T09:08:24.260073+03:00",
+  "updatedAtLabel": "19 Aralık 2026 09:08 (İstanbul)",
+  "count": 48,
   "products": [
     {
       "code": "ST0009",
@@ -40,12 +40,6 @@
       "price": 73500
     },
     {
-      "code": "ST0180",
-      "name": "İPHONE 13 PRO MAX 128GB SİYAH PİL 78",
-      "imei": "351339417157309",
-      "price": 42500
-    },
-    {
       "code": "ST0184",
       "name": "İPHONE 14 PRO 128GB SİYAH PİL SERVİS",
       "imei": "357170541780565",
@@ -62,12 +56,6 @@
       "name": "İPHONE 16 PRO MAX 256GB ÇÖL 5 AY GARANTİLİ PİL 92",
       "imei": "353397163598397",
       "price": 88000
-    },
-    {
-      "code": "ST0215",
-      "name": "İPHONE 13 PRO MAX 256GB MAVİ PİL 79",
-      "imei": "358442713650077",
-      "price": 45000
     },
     {
       "code": "ST0230",
@@ -169,12 +157,6 @@
       "code": "ST0312",
       "name": "İPHONE 15 128GB MAVİ PİL 86",
       "imei": "357291744037569",
-      "price": 40000
-    },
-    {
-      "code": "ST0313",
-      "name": "İPHONE 15 128GB PEMBE PİL 86",
-      "imei": "353173587022631",
       "price": 40000
     },
     {
