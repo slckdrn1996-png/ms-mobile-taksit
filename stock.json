@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T14:36:33.987375+03:00",
-  "updatedAtLabel": "20 Aralık 2026 14:36 (İstanbul)",
-  "count": 54,
+  "updatedAt": "2026-12-20T15:09:22.183320+03:00",
+  "updatedAtLabel": "20 Aralık 2026 15:09 (İstanbul)",
+  "count": 55,
   "products": [
     {
       "code": "ST0009",
@@ -272,6 +272,12 @@
       "name": "İPHONE 17 256GB BEYAZ 12 AY GARANTİLİ PİL 96",
       "imei": "350135176000552",
       "price": 75000
+    },
+    {
+      "code": "ST0343",
+      "name": "İPHONE 13 PRO 128GB MAVİ PİL 68 PASAPORT KAYITLI",
+      "imei": "357066530428580",
+      "price": 38000
     },
     {
       "code": "ST0042",
