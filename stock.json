@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T20:12:36.018932+03:00",
-  "updatedAtLabel": "21 Aralık 2026 20:12 (İstanbul)",
-  "count": 53,
+  "updatedAt": "2026-12-21T20:38:49.349955+03:00",
+  "updatedAtLabel": "21 Aralık 2026 20:38 (İstanbul)",
+  "count": 52,
   "products": [
     {
       "code": "ST0009",
@@ -224,12 +224,6 @@
       "name": "APPLE WATCH ULTRA 3 49MM YURT DIŞI",
       "imei": "",
       "price": 35000
-    },
-    {
-      "code": "ST0337",
-      "name": "İPHONE 17 PRO MAX 256GB TURUNCU KAPALI KUTU MF",
-      "imei": "358150328869277",
-      "price": 115000
     },
     {
       "code": "ST0338",
