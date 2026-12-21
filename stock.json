@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T11:41:58.551790+03:00",
-  "updatedAtLabel": "21 Aralık 2026 11:41 (İstanbul)",
-  "count": 55,
+  "updatedAt": "2026-12-21T12:14:49.971732+03:00",
+  "updatedAtLabel": "21 Aralık 2026 12:14 (İstanbul)",
+  "count": 54,
   "products": [
     {
       "code": "ST0009",
@@ -38,12 +38,6 @@
       "name": "İPHONE 16 PRO 128GB NATUREL PİL 88",
       "imei": "355018534224043",
       "price": 73500
-    },
-    {
-      "code": "ST0184",
-      "name": "İPHONE 14 PRO 128GB SİYAH PİL SERVİS",
-      "imei": "357170541780565",
-      "price": 45000
     },
     {
       "code": "ST0195",
