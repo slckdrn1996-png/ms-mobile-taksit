@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T15:42:12.352525+03:00",
-  "updatedAtLabel": "23 Aralık 2026 15:42 (İstanbul)",
-  "count": 54,
+  "updatedAt": "2026-12-23T16:12:51.180578+03:00",
+  "updatedAtLabel": "23 Aralık 2026 16:12 (İstanbul)",
+  "count": 53,
   "products": [
     {
       "code": "ST0009",
@@ -212,12 +212,6 @@
       "name": "İPHONE 17 PRO MAX 256GB BEYAZ 21 AY GARANTİLİ PİL 100",
       "imei": "352006893197419",
       "price": 115000
-    },
-    {
-      "code": "ST0334",
-      "name": "İPHONE 18 PRO MAX 512GB MAVİ 22 AY GARANTİLİ PİL 100 DEVİR 25",
-      "imei": "357565516859478",
-      "price": 145000
     },
     {
       "code": "ST0335",
