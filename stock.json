@@ -1,19 +1,13 @@
 {
-  "updatedAt": "2026-12-23T16:12:51.180578+03:00",
-  "updatedAtLabel": "23 Aralık 2026 16:12 (İstanbul)",
-  "count": 53,
+  "updatedAt": "2026-12-23T16:46:16.664711+03:00",
+  "updatedAtLabel": "23 Aralık 2026 16:46 (İstanbul)",
+  "count": 52,
   "products": [
     {
       "code": "ST0009",
       "name": "İPHONE 15 PLUS 128GB YEŞİL GARANTİ 1 AY PİL 86",
       "imei": "3562238155970510",
       "price": 50000
-    },
-    {
-      "code": "ST0014",
-      "name": "İPHONE 16 PRO MAX 256GB NATUREL 6 AY GARANTİLİ PİL 91",
-      "imei": "355011340102274",
-      "price": 88000
     },
     {
       "code": "ST0016",
