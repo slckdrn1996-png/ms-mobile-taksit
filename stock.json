@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T18:38:05.546074+03:00",
-  "updatedAtLabel": "23 Aralık 2026 18:38 (İstanbul)",
-  "count": 52,
+  "updatedAt": "2026-12-23T19:10:02.431673+03:00",
+  "updatedAtLabel": "23 Aralık 2026 19:10 (İstanbul)",
+  "count": 51,
   "products": [
     {
       "code": "ST0009",
@@ -194,12 +194,6 @@
       "name": "İPHONE 13 128GB SİYAH PİL SERVİS",
       "imei": "351212584434886",
       "price": 25000
-    },
-    {
-      "code": "ST0332",
-      "name": "İPHONE DUO 256GB BEYAZ KAPALI KUTU 24 AY GARANTİLİ AF",
-      "imei": "357773492263091",
-      "price": 190000
     },
     {
       "code": "ST0333",
