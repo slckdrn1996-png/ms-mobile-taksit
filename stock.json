@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T15:39:25.965289+03:00",
-  "updatedAtLabel": "24 Aralık 2026 15:39 (İstanbul)",
+  "updatedAt": "2026-12-24T16:14:29.002908+03:00",
+  "updatedAtLabel": "24 Aralık 2026 16:14 (İstanbul)",
   "count": 53,
   "products": [
     {
@@ -140,12 +140,6 @@
       "name": "İPHONE 16 PRO 128GB NATUREL PİL 86",
       "imei": "351385191260272",
       "price": 72000
-    },
-    {
-      "code": "ST0312",
-      "name": "İPHONE 15 128GB MAVİ PİL 86",
-      "imei": "357291744037569",
-      "price": 40000
     },
     {
       "code": "ST0314",
@@ -320,6 +314,12 @@
       "name": "VİVO X300 ULTRA 512GB YEŞİL 23 AY GARANTİLİ",
       "imei": "",
       "price": 80000
+    },
+    {
+      "code": "ST0349",
+      "name": "PLAYSTATİON 5 SLİM CİFT KOL",
+      "imei": "",
+      "price": 35000
     }
   ]
 }
