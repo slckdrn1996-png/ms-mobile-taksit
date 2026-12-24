@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T11:11:23.451655+03:00",
-  "updatedAtLabel": "24 Aralık 2026 11:11 (İstanbul)",
-  "count": 52,
+  "updatedAt": "2026-12-24T11:44:28.448461+03:00",
+  "updatedAtLabel": "24 Aralık 2026 11:44 (İstanbul)",
+  "count": 54,
   "products": [
     {
       "code": "ST0009",
@@ -254,6 +254,18 @@
       "name": "İPHONE 15 PRO 128GB MAVİ PİL 88",
       "imei": "350719114778476",
       "price": 63000
+    },
+    {
+      "code": "ST0347",
+      "name": "İPHONE 18 PRO MAX 512GB MAVİ KAPALI KUTU MF",
+      "imei": "358687532488444",
+      "price": 155000
+    },
+    {
+      "code": "ST0348",
+      "name": "İPHONE 13 PRO MAX 128GB YEŞİL PİL 82 PASAPORT KAYITLI",
+      "imei": "359272539793713",
+      "price": 45000
     },
     {
       "code": "ST0042",
