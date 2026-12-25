@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T09:38:31.383494+03:00",
-  "updatedAtLabel": "25 Aralık 2026 09:38 (İstanbul)",
-  "count": 53,
+  "updatedAt": "2026-12-25T10:12:51.741744+03:00",
+  "updatedAtLabel": "25 Aralık 2026 10:12 (İstanbul)",
+  "count": 51,
   "products": [
     {
       "code": "ST0009",
@@ -226,12 +226,6 @@
       "price": 75000
     },
     {
-      "code": "ST0343",
-      "name": "İPHONE 13 PRO 128GB MAVİ PİL 68 PASAPORT KAYITLI",
-      "imei": "357066530428580",
-      "price": 38000
-    },
-    {
       "code": "ST0345",
       "name": "İPHONE 17 PRO 256GB BEYAZ 23 AY GARANTİLİ PİL 100",
       "imei": "355969465971122",
@@ -248,12 +242,6 @@
       "name": "İPHONE 18 PRO MAX 512GB MAVİ KAPALI KUTU MF",
       "imei": "358687532488444",
       "price": 155000
-    },
-    {
-      "code": "ST0348",
-      "name": "İPHONE 13 PRO MAX 128GB YEŞİL PİL 82 PASAPORT KAYITLI",
-      "imei": "359272539793713",
-      "price": 45000
     },
     {
       "code": "ST0042",
