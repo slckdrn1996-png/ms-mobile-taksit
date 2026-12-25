@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T10:37:15.693128+03:00",
-  "updatedAtLabel": "25 Aralık 2026 10:37 (İstanbul)",
-  "count": 51,
+  "updatedAt": "2026-12-25T11:13:17.301849+03:00",
+  "updatedAtLabel": "25 Aralık 2026 11:13 (İstanbul)",
+  "count": 52,
   "products": [
     {
       "code": "ST0009",
@@ -244,6 +244,18 @@
       "price": 155000
     },
     {
+      "code": "ST0350",
+      "name": "İPHONE 16 PRO MAX 256GB ÇÖL PİL 90",
+      "imei": "351361540700482",
+      "price": 80000
+    },
+    {
+      "code": "ST0351",
+      "name": "İPHONE 18 PRO MAX 512GB SİYAH 22 AY GARANTİLİ PİL 100 DEVİR 30",
+      "imei": "358740301299433",
+      "price": 145000
+    },
+    {
       "code": "ST0042",
       "name": "APPLE ŞARJ KABLOSU",
       "imei": "",
@@ -296,12 +308,6 @@
       "name": "İPHONE 18 PRO MAX 512GB BORDO KAPALI KUTU 24 AY GARANTİLİ MF",
       "imei": "359544635268133",
       "price": 160000
-    },
-    {
-      "code": "ST0344",
-      "name": "VİVO X300 ULTRA 512GB YEŞİL 23 AY GARANTİLİ",
-      "imei": "",
-      "price": 80000
     },
     {
       "code": "ST0349",
