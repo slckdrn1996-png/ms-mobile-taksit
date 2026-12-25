@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T15:10:02.265917+03:00",
-  "updatedAtLabel": "25 Aralık 2026 15:10 (İstanbul)",
-  "count": 51,
+  "updatedAt": "2026-12-25T15:42:21.693186+03:00",
+  "updatedAtLabel": "25 Aralık 2026 15:42 (İstanbul)",
+  "count": 49,
   "products": [
     {
       "code": "ST0009",
@@ -238,12 +238,6 @@
       "price": 155000
     },
     {
-      "code": "ST0350",
-      "name": "İPHONE 16 PRO MAX 256GB ÇÖL PİL 90",
-      "imei": "351361540700482",
-      "price": 80000
-    },
-    {
       "code": "ST0351",
       "name": "İPHONE 18 PRO MAX 512GB SİYAH 22 AY GARANTİLİ PİL 100 DEVİR 30",
       "imei": "358740301299433",
@@ -284,12 +278,6 @@
       "name": "SAMSUNG GALAXY S25 ULTRA 512GB SİYAH TÜRKİYE",
       "imei": "354911397137027",
       "price": 58000
-    },
-    {
-      "code": "ST0282",
-      "name": "İPAD A16 128GB BEYAZ 22 AY GARANTİLİ",
-      "imei": "",
-      "price": 20000
     },
     {
       "code": "ST0318",
