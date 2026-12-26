@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T08:10:26.841290+03:00",
-  "updatedAtLabel": "26 Aralık 2026 08:10 (İstanbul)",
-  "count": 49,
+  "updatedAt": "2026-12-26T08:41:59.004041+03:00",
+  "updatedAtLabel": "26 Aralık 2026 08:41 (İstanbul)",
+  "count": 48,
   "products": [
     {
       "code": "ST0009",
@@ -110,12 +110,6 @@
       "name": "İPHONE 15 PRO 256GB BEYAZ PİL 89",
       "imei": "351135560516881",
       "price": 65000
-    },
-    {
-      "code": "ST0297",
-      "name": "İPHONE 16 128GB SİYAH 18 AY GARANTİLİ PİL 97",
-      "imei": "356004164679534",
-      "price": 60000
     },
     {
       "code": "ST0298",
