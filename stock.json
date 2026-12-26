@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T09:39:59.252798+03:00",
-  "updatedAtLabel": "26 Aralık 2026 09:39 (İstanbul)",
-  "count": 48,
+  "updatedAt": "2026-12-26T10:11:08.958692+03:00",
+  "updatedAtLabel": "26 Aralık 2026 10:11 (İstanbul)",
+  "count": 50,
   "products": [
     {
       "code": "ST0009",
@@ -236,6 +236,18 @@
       "name": "İPHONE 18 PRO MAX 512GB SİYAH 22 AY GARANTİLİ PİL 100 DEVİR 30",
       "imei": "358740301299433",
       "price": 145000
+    },
+    {
+      "code": "ST0352",
+      "name": "İPHONE 14 PRO 128GB SİYAH PİL 86",
+      "imei": "350666979156977",
+      "price": 50000
+    },
+    {
+      "code": "ST0353",
+      "name": "İPHONE 14 PRO MAX 256GB MOR PASAPORT KAYITLI PİL 79",
+      "imei": "352472885626262",
+      "price": 53000
     },
     {
       "code": "ST0042",
