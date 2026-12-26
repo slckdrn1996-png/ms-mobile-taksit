@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T16:46:23.737701+03:00",
-  "updatedAtLabel": "26 Aralık 2026 16:46 (İstanbul)",
-  "count": 52,
+  "updatedAt": "2026-12-26T17:10:03.099459+03:00",
+  "updatedAtLabel": "26 Aralık 2026 17:10 (İstanbul)",
+  "count": 51,
   "products": [
     {
       "code": "ST0009",
@@ -242,12 +242,6 @@
       "name": "İPHONE 14 PRO MAX 256GB MOR PASAPORT KAYITLI PİL 79",
       "imei": "352472885626262",
       "price": 53000
-    },
-    {
-      "code": "ST0354",
-      "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU 24 AY GARANTİLİ AF",
-      "imei": "359544637831177",
-      "price": 150000
     },
     {
       "code": "ST0355",
