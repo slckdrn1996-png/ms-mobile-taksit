@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T17:06:18.301149+03:00",
-  "updatedAtLabel": "27 Aralık 2026 17:06 (İstanbul)",
-  "count": 51,
+  "updatedAt": "2026-12-27T17:41:07.573810+03:00",
+  "updatedAtLabel": "27 Aralık 2026 17:41 (İstanbul)",
+  "count": 49,
   "products": [
     {
       "code": "ST0009",
@@ -62,12 +62,6 @@
       "name": "İPHONE 18 PRO 256GB MAVİ KAPALI KUTU AF",
       "imei": "352378756832469",
       "price": 135000
-    },
-    {
-      "code": "ST0277",
-      "name": "İPHONE 16 PRO 128GB ÇÖL PİL 90",
-      "imei": "359860302996420",
-      "price": 75000
     },
     {
       "code": "ST0280",
@@ -212,12 +206,6 @@
       "name": "İPHONE 17 PRO 256GB BEYAZ 23 AY GARANTİLİ PİL 100",
       "imei": "355969465971122",
       "price": 105000
-    },
-    {
-      "code": "ST0346",
-      "name": "İPHONE 15 PRO 128GB MAVİ PİL 88",
-      "imei": "350719114778476",
-      "price": 63000
     },
     {
       "code": "ST0347",
