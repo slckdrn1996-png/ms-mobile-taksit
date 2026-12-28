@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T12:41:59.072393+03:00",
-  "updatedAtLabel": "28 Aralık 2026 12:41 (İstanbul)",
-  "count": 50,
+  "updatedAt": "2026-12-28T13:09:28.744907+03:00",
+  "updatedAtLabel": "28 Aralık 2026 13:09 (İstanbul)",
+  "count": 49,
   "products": [
     {
       "code": "ST0009",
@@ -290,12 +290,6 @@
       "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU 24 AY GARANTİLİ MF",
       "imei": "353886338572394",
       "price": 147000
-    },
-    {
-      "code": "ST0323",
-      "name": "İPHONE 18 PRO MAX 512GB BORDO KAPALI KUTU 24 AY GARANTİLİ MF",
-      "imei": "359544635268133",
-      "price": 160000
     },
     {
       "code": "ST0349",
