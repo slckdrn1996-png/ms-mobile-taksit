@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T14:15:47.640510+03:00",
-  "updatedAtLabel": "28 Aralık 2026 14:15 (İstanbul)",
-  "count": 47,
+  "updatedAt": "2026-12-28T14:42:13.090739+03:00",
+  "updatedAtLabel": "28 Aralık 2026 14:42 (İstanbul)",
+  "count": 48,
   "products": [
     {
       "code": "ST0009",
@@ -236,6 +236,12 @@
       "name": "İPHONE 15 PRO MAX 256GB NATUREL PİL 86 PASAPORT KAYITLI",
       "imei": "350793221673698",
       "price": 68000
+    },
+    {
+      "code": "ST0361",
+      "name": "İPHONE 14 PRO 128GB MOR PİL 72",
+      "imei": "357170543137731",
+      "price": 45000
     },
     {
       "code": "ST0042",
