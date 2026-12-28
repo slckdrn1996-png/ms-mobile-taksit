@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T22:07:26.531343+03:00",
-  "updatedAtLabel": "28 Aralık 2026 22:07 (İstanbul)",
-  "count": 48,
+  "updatedAt": "2026-12-28T22:39:15.159630+03:00",
+  "updatedAtLabel": "28 Aralık 2026 22:39 (İstanbul)",
+  "count": 49,
   "products": [
     {
       "code": "ST0009",
@@ -242,6 +242,12 @@
       "name": "İPHONE 17 PRO 256GB BEYAZ 14 AY GARANTİLİ PİL 99",
       "imei": "356790846324537",
       "price": 102000
+    },
+    {
+      "code": "ST0363",
+      "name": "GOOGLE PİXEL 10 PRO XL 256GB MAVİ KAYITLI",
+      "imei": "",
+      "price": 39000
     },
     {
       "code": "ST0042",
