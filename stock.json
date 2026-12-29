@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T17:15:37.332538+03:00",
-  "updatedAtLabel": "29 Aralık 2026 17:15 (İstanbul)",
-  "count": 49,
+  "updatedAt": "2026-12-29T17:41:58.847045+03:00",
+  "updatedAtLabel": "29 Aralık 2026 17:41 (İstanbul)",
+  "count": 48,
   "products": [
     {
       "code": "ST0009",
@@ -230,12 +230,6 @@
       "name": "PLAYSTATİON 5 SLİM CİFT KOL",
       "imei": "",
       "price": 35000
-    },
-    {
-      "code": "ST0351",
-      "name": "İPHONE 18 PRO MAX 512GB SİYAH 22 AY GARANTİLİ PİL 100 DEVİR 30",
-      "imei": "358740301299433",
-      "price": 145000
     },
     {
       "code": "ST0352",
