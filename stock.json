@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T16:14:30.370660+03:00",
-  "updatedAtLabel": "29 Aralık 2026 16:14 (İstanbul)",
-  "count": 50,
+  "updatedAt": "2026-12-29T16:41:17.981049+03:00",
+  "updatedAtLabel": "29 Aralık 2026 16:41 (İstanbul)",
+  "count": 49,
   "products": [
     {
       "code": "ST0009",
@@ -184,12 +184,6 @@
       "price": 25000
     },
     {
-      "code": "ST0333",
-      "name": "İPHONE 17 PRO MAX 256GB BEYAZ 21 AY GARANTİLİ PİL 100",
-      "imei": "352006893197419",
-      "price": 115000
-    },
-    {
       "code": "ST0335",
       "name": "APPLE WATCH ULTRA 3 49MM YURT DIŞI",
       "imei": "",
@@ -262,12 +256,6 @@
       "price": 150000
     },
     {
-      "code": "ST0356",
-      "name": "İPHONE 18 PRO MAX 256GB BORDO KAPALI KUTU 24 AY GARANTİLİ AF",
-      "imei": "350214718346482",
-      "price": 150000
-    },
-    {
       "code": "ST0359",
       "name": "İPHONE 15 PRO 256GB SİYAH PİL 86",
       "imei": "35500240636097",
@@ -302,6 +290,12 @@
       "name": "İPHONE 13 128GB BEYAZ PİL SERVİS",
       "imei": "351509523951940",
       "price": 25000
+    },
+    {
+      "code": "ST0365",
+      "name": "İPHONE 15 128GB YEŞİL 4 AY GARANTİLİ PİL 86",
+      "imei": "354222854382704",
+      "price": 42000
     }
   ]
 }
