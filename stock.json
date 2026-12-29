@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T11:09:41.698012+03:00",
-  "updatedAtLabel": "29 Aralık 2026 11:09 (İstanbul)",
-  "count": 49,
+  "updatedAt": "2026-12-29T11:44:00.668390+03:00",
+  "updatedAtLabel": "29 Aralık 2026 11:44 (İstanbul)",
+  "count": 50,
   "products": [
     {
       "code": "ST0009",
@@ -296,6 +296,12 @@
       "name": "GOOGLE PİXEL 10 PRO XL 256GB MAVİ KAYITLI",
       "imei": "",
       "price": 39000
+    },
+    {
+      "code": "ST0364",
+      "name": "İPHONE 13 128GB BEYAZ PİL SERVİS",
+      "imei": "351509523951940",
+      "price": 25000
     }
   ]
 }
